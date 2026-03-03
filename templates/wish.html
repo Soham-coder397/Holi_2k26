@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Holi {{ name }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<audio autoplay loop>
+    <source src="{{ url_for('static', filename='holi.mp3') }}">
+</audio>
+
+<div class="glass-card">
+    <h1>🎨 Happy Holi, {{ name }}! 🎊</h1>
+    <p>May your life be colorful & successful 💖</p>
+</div>
+
+</body>
+</html>

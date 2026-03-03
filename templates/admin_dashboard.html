@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="glass-card">
+    <h1>📊 Holi Dashboard</h1>
+    <h3>Total Wishes: {{ total }}</h3>
+    <a href="/logout">Logout</a>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Action</th>
+        </tr>
+
+        {% for wish in wishes %}
+        <tr>
+            <td>{{ wish[0] }}</td>
+            <td>{{ wish[1] }}</td>
+            <td>{{ wish[2] }}</td>
+            <td><a href="/delete/{{ wish[0] }}">🗑 Delete</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+</body>
+</html>

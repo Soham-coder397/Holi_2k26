@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Holi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="glass-card">
+    <h1>🌈 Happy Holi 2026 🎉</h1>
+    <form method="POST">
+        <input type="text" name="name" placeholder="Enter Your Name" required>
+        <button type="submit" onclick="colorSplash()">💥 Generate Wish</button>
+    </form>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
